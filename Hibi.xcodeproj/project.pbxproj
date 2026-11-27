@@ -1,0 +1,314 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = 1;
+	"objectVersion" = 77;
+	"objects" = {
+		"000000000000000000000001" = {
+			"isa" = "PBXProject";
+			"mainGroup" = "000000000000000000000003";
+			"productRefGroup" = "000000000000000000000002";
+			"targets" = ("00000000000000000000000C", "000000000000000000000017", "000000000000000000000022");
+			"compatibilityVersion" = "Xcode 16.0";
+			"developmentRegion" = "en";
+			"knownRegions" = ("en", "Base");
+			"projectDirPath" = "";
+			"attributes" = {
+				"TargetAttributes" = {
+					"000000000000000000000017" = {
+						"TestTargetID" = "00000000000000000000000C";
+					};
+					"000000000000000000000022" = {
+						"TestTargetID" = "00000000000000000000000C";
+					};
+				};
+			};
+			"buildConfigurationList" = "000000000000000000000025";
+		};
+		"000000000000000000000002" = {
+			"isa" = "PBXGroup";
+			"name" = "Products";
+			"children" = ("000000000000000000000005", "00000000000000000000000E", "000000000000000000000019");
+			"sourceTree" = "<group>";
+		};
+		"000000000000000000000003" = {
+			"isa" = "PBXGroup";
+			"children" = ("000000000000000000000002", "000000000000000000000004", "00000000000000000000000D", "000000000000000000000018");
+			"sourceTree" = "<group>";
+		};
+		"000000000000000000000004" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Hibi";
+			"sourceTree" = "<group>";
+		};
+		"000000000000000000000005" = {
+			"isa" = "PBXFileReference";
+			"path" = "Hibi.app";
+			"explicitFileType" = "wrapper.application";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"000000000000000000000006" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "Hibi";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.example.hibi";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CODE_SIGN_ENTITLEMENTS" = "Hibi/Hibi.entitlements";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.productivity";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+		};
+		"000000000000000000000007" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "Hibi";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.example.hibi";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CODE_SIGN_ENTITLEMENTS" = "Hibi/Hibi.entitlements";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.productivity";
+			};
+		};
+		"000000000000000000000008" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationName" = "Release";
+			"defaultConfigurationIsVisible" = 0;
+			"buildConfigurations" = ("000000000000000000000006", "000000000000000000000007");
+		};
+		"000000000000000000000009" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"00000000000000000000000A" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"00000000000000000000000B" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"00000000000000000000000C" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "Hibi";
+			"productName" = "Hibi";
+			"productReference" = "000000000000000000000005";
+			"productType" = "com.apple.product-type.application";
+			"fileSystemSynchronizedGroups" = ("000000000000000000000004");
+			"buildConfigurationList" = "000000000000000000000008";
+			"buildPhases" = ("000000000000000000000009", "00000000000000000000000A", "00000000000000000000000B");
+			"dependencies" = ();
+			"buildRules" = ();
+		};
+		"00000000000000000000000D" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "HibiTests";
+			"sourceTree" = "<group>";
+		};
+		"00000000000000000000000E" = {
+			"isa" = "PBXFileReference";
+			"path" = "HibiTests.xctest";
+			"explicitFileType" = "wrapper.cfbundle";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"00000000000000000000000F" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "000000000000000000000001";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "00000000000000000000000C";
+			"remoteInfo" = "Hibi";
+		};
+		"000000000000000000000010" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "00000000000000000000000C";
+			"targetProxy" = "00000000000000000000000F";
+		};
+		"000000000000000000000011" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "HibiTests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.example.hibi.HibiTests";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Hibi.app/Contents/MacOS/Hibi";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+		};
+		"000000000000000000000012" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "HibiTests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.example.hibi.HibiTests";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Hibi.app/Contents/MacOS/Hibi";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+			};
+		};
+		"000000000000000000000013" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationName" = "Release";
+			"defaultConfigurationIsVisible" = 0;
+			"buildConfigurations" = ("000000000000000000000011", "000000000000000000000012");
+		};
+		"000000000000000000000014" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"000000000000000000000015" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"000000000000000000000016" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"000000000000000000000017" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "HibiTests";
+			"productName" = "HibiTests";
+			"productReference" = "00000000000000000000000E";
+			"productType" = "com.apple.product-type.bundle.unit-test";
+			"fileSystemSynchronizedGroups" = ("00000000000000000000000D");
+			"buildConfigurationList" = "000000000000000000000013";
+			"buildPhases" = ("000000000000000000000014", "000000000000000000000015", "000000000000000000000016");
+			"dependencies" = ("000000000000000000000010");
+			"buildRules" = ();
+		};
+		"000000000000000000000018" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "HibiUITests";
+			"sourceTree" = "<group>";
+		};
+		"000000000000000000000019" = {
+			"isa" = "PBXFileReference";
+			"path" = "HibiUITests.xctest";
+			"explicitFileType" = "wrapper.cfbundle";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"00000000000000000000001A" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "000000000000000000000001";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "00000000000000000000000C";
+			"remoteInfo" = "Hibi";
+		};
+		"00000000000000000000001B" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "00000000000000000000000C";
+			"targetProxy" = "00000000000000000000001A";
+		};
+		"00000000000000000000001C" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "HibiUITests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.example.hibi.HibiUITests";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_TARGET_NAME" = "Hibi";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+		};
+		"00000000000000000000001D" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "HibiUITests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.example.hibi.HibiUITests";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_TARGET_NAME" = "Hibi";
+			};
+		};
+		"00000000000000000000001E" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationName" = "Release";
+			"defaultConfigurationIsVisible" = 0;
+			"buildConfigurations" = ("00000000000000000000001C", "00000000000000000000001D");
+		};
+		"00000000000000000000001F" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"000000000000000000000020" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"000000000000000000000021" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"000000000000000000000022" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "HibiUITests";
+			"productName" = "HibiUITests";
+			"productReference" = "000000000000000000000019";
+			"productType" = "com.apple.product-type.bundle.ui-testing";
+			"fileSystemSynchronizedGroups" = ("000000000000000000000018");
+			"buildConfigurationList" = "00000000000000000000001E";
+			"buildPhases" = ("00000000000000000000001F", "000000000000000000000020", "000000000000000000000021");
+			"dependencies" = ("00000000000000000000001B");
+			"buildRules" = ();
+		};
+		"000000000000000000000023" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"SDKROOT" = "macosx";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"MACOSX_DEPLOYMENT_TARGET" = "26.0";
+				"SWIFT_VERSION" = "6.0";
+				"CODE_SIGN_STYLE" = "Manual";
+				"CODE_SIGN_IDENTITY" = "-";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+		};
+		"000000000000000000000024" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SDKROOT" = "macosx";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CODE_SIGN_INJECT_BASE_ENTITLEMENTS" = "NO";
+				"MACOSX_DEPLOYMENT_TARGET" = "26.0";
+				"SWIFT_VERSION" = "6.0";
+				"CODE_SIGN_STYLE" = "Manual";
+				"CODE_SIGN_IDENTITY" = "-";
+			};
+		};
+		"000000000000000000000025" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationName" = "Release";
+			"defaultConfigurationIsVisible" = 0;
+			"buildConfigurations" = ("000000000000000000000023", "000000000000000000000024");
+		};
+	};
+	"rootObject" = "000000000000000000000001";
+}

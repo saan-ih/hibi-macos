@@ -1,0 +1,16 @@
+.DS_Store
+.artifacts/
+DerivedData/
+.build/
+*.xcuserstate
+xcuserdata/
+*.mobileprovision
+*.p12
+dist/
+
+# Internal / local-only docs
+prompt.md
+AGENTS.md
+IMPLEMENTATION_STATUS.md
+docs/
+design/tokens.json
